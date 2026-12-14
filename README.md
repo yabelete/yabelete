@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# YALFAL BELETE 👨‍💻
+# YALFAL BELETE 
 
 ### Computer Science & Engineering Student | Aspiring Software Developer
 
@@ -16,23 +16,23 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 Hello! I'm **Yalfal Belete**, a fourth-year Computer Science and Engineering student at Bule Hora University, Ethiopia.
 
 I'm passionate about software development, computer networking, and technology.
 
-- 🎓 Computer Science & Engineering student.
-- 💻 Interested in building real-world software applications.
-- 🌱 Currently improving my Python and Django skills.
-- 🌐 Interested in networking and IT infrastructure.
-- 🗄️ Learning database management with PostgreSQL.
-- 🚀 Building academic and personal projects.
-- 🎯 Working toward becoming a professional software developer.
+-  Computer Science & Engineering student.
+-  Interested in building real-world software applications.
+-  Currently improving my Python and Django skills.
+-  Interested in networking and IT infrastructure.
+-  Learning database management with PostgreSQL.
+-  Building academic and personal projects.
+-  Working toward becoming a professional software developer.
 
 ---
 
-## 🛠️ My Technical Skills
+##  My Technical Skills
 
 ### Programming Languages
 
@@ -67,9 +67,9 @@ I'm passionate about software development, computer networking, and technology.
 
 ---
 
-## 🚀 My Projects
+##  My Projects
 
-### 🛒 EthiopiaMart
+###  EthiopiaMart
 An e-commerce website project inspired by modern online shopping platforms.
 
 - Product browsing and searching.
@@ -79,7 +79,7 @@ An e-commerce website project inspired by modern online shopping platforms.
 
 **Technologies:** HTML, CSS, JavaScript.
 
-### 🎓 Smart Campus
+###  Smart Campus
 A Smart Campus Career and Skill-Gap Analytics Platform.
 
 - Student career and skill development concept.
@@ -88,21 +88,21 @@ A Smart Campus Career and Skill-Gap Analytics Platform.
 
 **Technologies:** Node.js, Express.js, PostgreSQL.
 
-### 🌟 TalentPath
+###  TalentPath
 A planned skill development and career platform.
 
 - Career exploration.
 - Skill development.
 - Learning progress tracking.
 
-### 💻 Personal Portfolio
+###  Personal Portfolio
 A Django-based personal portfolio website showcasing my professional journey and projects.
 
 **Technologies:** Python, Django, HTML, CSS, JavaScript.
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
@@ -114,7 +114,7 @@ A Django-based personal portfolio website showcasing my professional journey and
 
 ---
 
-## 🎯 My Learning Goals
+##  My Learning Goals
 
 - Improve Python programming.
 - Master Django web development.
@@ -126,12 +126,12 @@ A Django-based personal portfolio website showcasing my professional journey and
 
 ---
 
-## 🤝 Connect With Me
+##  Connect With Me
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-black?style=for-the-badge&logo=github)](https://github.com/yabelete)
 
-**"Learning Today, Building Tomorrow."** 🚀
+**"Learning Today, Building Tomorrow."** 
 
 </div>
